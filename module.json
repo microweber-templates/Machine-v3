@@ -1,0 +1,11 @@
+{
+    "name": "Machine",
+    "alias": "machine",
+    "description": "Machine \u2014 a thin child of the Base template.",
+    "keywords": [],
+    "priority": 100,
+    "providers": [
+        "Templates\\Machine\\Providers\\MachineTemplateServiceProvider"
+    ],
+    "files": []
+}
